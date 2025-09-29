@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "639005284543",
+    "project_id": "cashitest",
+    "storage_bucket": "cashitest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639005284543:android:cb9a7dec5863c8309cce0a",
+        "android_client_info": {
+          "package_name": "com.vaderot.cashi_test.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwT0oiMXxDLfsDhWHwC9Y0yxf3DIALqR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
